@@ -1,0 +1,101 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #fffffc;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.top-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 14px 18px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 1px solid #beb7a4;
+  background-color: #fffffc;
+  color: #000000;
+}
+
+select {
+  padding: 14px 18px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 1px solid #beb7a4;
+  cursor: pointer;
+  background-color: #fffffc;
+  color: #000000;
+}
+
+.fa-plus {
+  color: #000000;
+  cursor: pointer;
+  font-size: 24px;
+  margin-left: 10px;
+  transition: transform 0.1s ease, color 0.2s ease;
+}
+
+.fa-plus:hover {
+  transform: scale(1.2);
+  color: #beb7a4;
+}
+
+h1 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  text-align: center;
+  color: #000000;
+}
+
+h3 {
+  text-align: center;
+  color: #beb7a4;
+}
+
+.clear-btn {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.clear-btn button {
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: none;
+  background-color: #000000;
+  color: #fffffc;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.clear-btn button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 600px) {
+  .top-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  input, select {
+    width: 100%;
+    margin: 5px 0;
+  }
+}

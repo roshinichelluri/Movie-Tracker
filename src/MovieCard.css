@@ -1,0 +1,78 @@
+.movie-card {
+  background-color: #fffffc;
+  color: #000000;
+  border-radius: 16px;
+  padding: 18px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 14px rgba(190,183,164,0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(190,183,164,0.5);
+}
+
+.movie-card h4 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.movie-card p {
+  margin: 0;
+  font-style: italic;
+  color: #beb7a4;
+}
+
+.movie-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 12px;
+}
+
+.movie-actions i {
+  font-size: 22px;
+  cursor: pointer;
+  transition: transform 0.1s ease, color 0.2s ease;
+  color: #beb7a4;
+}
+
+.movie-actions i:hover {
+  transform: scale(1.2);
+  color: #000000;
+}
+
+.movie-actions i.liked {
+  color: #000000;
+}
+
+.movie-actions i.watched {
+  color: #beb7a4;
+}
+
+.movie-actions i.unwatched {
+  color: #beb7a4;
+}
+
+.movie-actions button {
+  margin-left: auto;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #000000;
+  color: #fffffc;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.movie-actions button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
